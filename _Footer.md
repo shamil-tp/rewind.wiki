@@ -1,0 +1,1 @@
+Copyright © 2026 [shamil-tp](https://github.com/shamil-tp). All rights reserved.
